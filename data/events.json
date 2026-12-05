@@ -1,29 +1,83 @@
 {
-  "generated_at": "2026-12-04T11:30:13.139815+00:00",
+  "generated_at": "2026-12-05T04:10:57.843553+00:00",
   "sources": {
     "cninfo": {
       "ok": true,
-      "last_success_at": "2026-12-04T11:30:11.847600+00:00",
+      "last_success_at": "2026-12-05T04:10:52.858192+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "gfex": {
       "ok": true,
-      "last_success_at": "2026-12-04T11:30:13.139526+00:00",
+      "last_success_at": "2026-12-05T04:10:57.843004+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "customs": {
       "ok": true,
-      "last_success_at": "2026-12-04T11:30:13.139690+00:00",
+      "last_success_at": "2026-12-05T04:10:57.843202+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": "海关数据为月度发布，最新月份通常滞后 30-45 天"
     }
   },
   "events": [
+    {
+      "id": "cninfo-600487-20261205-4377",
+      "date": "2026-12-05",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:亨通光电关于召开2026年第六次临时股东会的通知",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612041832385094.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-603260-20261205-0a11",
+      "date": "2026-12-05",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "合盛硅业:合盛硅业关于控股股东一致行动人部分股份质押的公告",
+      "url": "https://data.eastmoney.com/notices/detail/603260/AN202612041832383994.html",
+      "event_type": "other",
+      "related_nodes": [
+        "603260",
+        "SI",
+        "polysilicon-dense",
+        "dmc",
+        "silicone-107",
+        "silicone-oil",
+        "fumed-silica"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-688303-20261205-79fe",
+      "date": "2026-12-05",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "大全能源:大全能源关于召开2026年第三季度业绩说明会的公告",
+      "url": "https://data.eastmoney.com/notices/detail/688303/AN202612041832376947.html",
+      "event_type": "other",
+      "related_nodes": [
+        "688303",
+        "SI",
+        "PS",
+        "polysilicon-dense"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
     {
       "id": "cninfo-601012-20261204-6c26",
       "date": "2026-12-04",
