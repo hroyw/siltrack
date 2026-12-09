@@ -1,29 +1,66 @@
 {
-  "generated_at": "2026-12-08T08:04:38.403117+00:00",
+  "generated_at": "2026-12-09T07:34:02.057796+00:00",
   "sources": {
     "cninfo": {
       "ok": true,
-      "last_success_at": "2026-12-08T08:04:37.639319+00:00",
+      "last_success_at": "2026-12-09T07:33:57.065051+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "gfex": {
       "ok": true,
-      "last_success_at": "2026-12-08T08:04:38.402682+00:00",
+      "last_success_at": "2026-12-09T07:34:02.057538+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "customs": {
       "ok": true,
-      "last_success_at": "2026-12-08T08:04:38.402856+00:00",
+      "last_success_at": "2026-12-09T07:34:02.057661+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": "海关数据为月度发布，最新月份通常滞后 30-45 天"
     }
   },
   "events": [
+    {
+      "id": "cninfo-603938-20261209-8068",
+      "date": "2026-12-09",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "三孚股份:关于为全资子公司提供担保的进展公告",
+      "url": "https://data.eastmoney.com/notices/detail/603938/AN202612081832482821.html",
+      "event_type": "other",
+      "related_nodes": [
+        "603938",
+        "SI",
+        "dmc",
+        "silicone-oil",
+        "fumed-silica"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-601012-20261209-8339",
+      "date": "2026-12-09",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "隆基绿能:关于控股股东股份解除质押的公告",
+      "url": "https://data.eastmoney.com/notices/detail/601012/AN202612081832479785.html",
+      "event_type": "other",
+      "related_nodes": [
+        "601012",
+        "PS",
+        "polysilicon-dense",
+        "wafer-m10",
+        "cell-topcon",
+        "module"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
     {
       "id": "cninfo-600487-20261205-4377",
       "date": "2026-12-05",
