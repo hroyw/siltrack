@@ -1,29 +1,236 @@
 {
-  "generated_at": "2026-12-09T07:34:02.057796+00:00",
+  "generated_at": "2026-12-10T11:11:12.125495+00:00",
   "sources": {
     "cninfo": {
       "ok": true,
-      "last_success_at": "2026-12-09T07:33:57.065051+00:00",
+      "last_success_at": "2026-12-10T11:11:07.504151+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "gfex": {
       "ok": true,
-      "last_success_at": "2026-12-09T07:34:02.057538+00:00",
+      "last_success_at": "2026-12-10T11:11:12.124157+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "customs": {
       "ok": true,
-      "last_success_at": "2026-12-09T07:34:02.057661+00:00",
+      "last_success_at": "2026-12-10T11:11:12.124603+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": "海关数据为月度发布，最新月份通常滞后 30-45 天"
     }
   },
   "events": [
+    {
+      "id": "cninfo-600522-20261210-f536",
+      "date": "2026-12-10",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "中天科技:江苏中天科技股份有限公司关于召开2026年第一次临时股东会的通知",
+      "url": "https://data.eastmoney.com/notices/detail/600522/AN202612091832529622.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600522",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600522-20261210-65d6",
+      "date": "2026-12-10",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "中天科技:江苏中天科技股份有限公司2027年员工持股计划管理办法",
+      "url": "https://data.eastmoney.com/notices/detail/600522/AN202612091832529623.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600522",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600522-20261210-2b59",
+      "date": "2026-12-10",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "中天科技:江苏中天科技股份有限公司2027年员工持股计划(草案)",
+      "url": "https://data.eastmoney.com/notices/detail/600522/AN202612091832529632.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600522",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600522-20261210-2a59",
+      "date": "2026-12-10",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "中天科技:江苏中天科技股份有限公司关于预计2027年度日常关联交易的公告",
+      "url": "https://data.eastmoney.com/notices/detail/600522/AN202612091832529628.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600522",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600522-20261210-d61a",
+      "date": "2026-12-10",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "中天科技:江苏中天科技股份有限公司职工代表大会关于公司2027年员工持股计划的决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/600522/AN202612091832529630.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600522",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600522-20261210-8cd9",
+      "date": "2026-12-10",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "中天科技:江苏中天科技股份有限公司董事会薪酬与考核委员会关于公司2027年员工持股计划事项的审核意见",
+      "url": "https://data.eastmoney.com/notices/detail/600522/AN202612091832529625.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600522",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600522-20261210-a23f",
+      "date": "2026-12-10",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "中天科技:江苏中天科技股份有限公司第九届董事会第十八次会议决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/600522/AN202612091832529627.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600522",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600522-20261210-4ea9",
+      "date": "2026-12-10",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "中天科技:江苏中天科技股份有限公司关于开展2027年度期货和衍生品交易的公告",
+      "url": "https://data.eastmoney.com/notices/detail/600522/AN202612091832529626.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600522",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600522-20261210-adda",
+      "date": "2026-12-10",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "中天科技:江苏中天科技股份有限公司关于增加2026年度日常关联交易预计额度的公告",
+      "url": "https://data.eastmoney.com/notices/detail/600522/AN202612091832529631.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600522",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600522-20261210-65a3",
+      "date": "2026-12-10",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "中天科技:江苏中天科技股份有限公司关于预计2027年度对外担保额度的公告",
+      "url": "https://data.eastmoney.com/notices/detail/600522/AN202612091832529629.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600522",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-603260-20261210-04c6",
+      "date": "2026-12-10",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "合盛硅业:合盛硅业关于控股股东一致行动人部分股份质押及解质押的公告",
+      "url": "https://data.eastmoney.com/notices/detail/603260/AN202612091832526281.html",
+      "event_type": "other",
+      "related_nodes": [
+        "603260",
+        "SI",
+        "polysilicon-dense",
+        "dmc",
+        "silicone-107",
+        "silicone-oil",
+        "fumed-silica"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600522-20261210-1282",
+      "date": "2026-12-10",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "中天科技:江苏中天科技股份有限公司2027年员工持股计划(草案)摘要",
+      "url": "https://data.eastmoney.com/notices/detail/600522/AN202612091832529624.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600522",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
     {
       "id": "cninfo-603938-20261209-8068",
       "date": "2026-12-09",
