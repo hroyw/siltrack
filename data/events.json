@@ -1,29 +1,327 @@
 {
-  "generated_at": "2026-12-11T12:01:19.832358+00:00",
+  "generated_at": "2026-12-12T12:14:38.055098+00:00",
   "sources": {
     "cninfo": {
       "ok": true,
-      "last_success_at": "2026-12-11T12:01:19.655033+00:00",
+      "last_success_at": "2026-12-12T12:14:36.028434+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "gfex": {
       "ok": true,
-      "last_success_at": "2026-12-11T12:01:19.832059+00:00",
+      "last_success_at": "2026-12-12T12:14:38.054516+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "customs": {
       "ok": true,
-      "last_success_at": "2026-12-11T12:01:19.832195+00:00",
+      "last_success_at": "2026-12-12T12:14:38.054715+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": "海关数据为月度发布，最新月份通常滞后 30-45 天"
     }
   },
   "events": [
+    {
+      "id": "cninfo-002129-20261212-ae3d",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "TCL中环:关于发行股份购买资产并募集配套资金暨关联交易事项的进展公告",
+      "url": "https://data.eastmoney.com/notices/detail/002129/AN202612111832635689.html",
+      "event_type": "other",
+      "related_nodes": [
+        "002129",
+        "PS",
+        "polysilicon-dense",
+        "wafer-m10",
+        "cell-topcon"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600487-20261212-74b1",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:亨通光电关于预计公司2027年度发生的日常关联交易的公告",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612111832634122.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600487-20261212-3357",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:亨通光电关于公司2027年度开展票据池业务的公告",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612111832634130.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600487-20261212-92af",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:亨通光电关于公司2027年度与日常经营生产业务相关的商品期货套期保值业务的公告",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612111832634128.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600487-20261212-d9ce",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:亨通光电关于公司2027年度开展外汇套期保值业务的公告",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612111832634127.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600487-20261212-5ef7",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:亨通光电关于召开2026年第七次临时股东会的通知",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612111832634133.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600487-20261212-362d",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:亨通光电关于公司2027年度向金融机构申请综合授信额度的公告",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612111832634129.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600487-20261212-9f20",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:亨通光电关于对亨通财务有限公司风险评估报告的公告",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612111832634123.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600487-20261212-9f36",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:亨通光电独立董事专门会议对第九届董事会第二十二次会议相关事项的审核意见",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612111832634125.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600487-20261212-3a8b",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:亨通光电关于2027年度为控股子公司及联营企业提供担保的公告",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612111832634132.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600487-20261212-f09e",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:亨通光电第九届董事会第二十二次会议决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612111832634124.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600487-20261212-020c",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:亨通光电关于与亨通财务有限公司签署金融服务框架协议暨日常关联交易的公告",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612111832634126.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-601012-20261212-1c62",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "隆基绿能:关于向下修正“隆22转债”转股价格暨转股停牌的公告",
+      "url": "https://data.eastmoney.com/notices/detail/601012/AN202612111832634040.html",
+      "event_type": "other",
+      "related_nodes": [
+        "601012",
+        "PS",
+        "polysilicon-dense",
+        "wafer-m10",
+        "cell-topcon",
+        "module"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-601012-20261212-db5d",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "隆基绿能:第六届董事会2026年第八次会议决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/601012/AN202612111832633737.html",
+      "event_type": "other",
+      "related_nodes": [
+        "601012",
+        "PS",
+        "polysilicon-dense",
+        "wafer-m10",
+        "cell-topcon",
+        "module"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-601012-20261212-7d0b",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "隆基绿能:2026年第一次临时股东会决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/601012/AN202612111832633739.html",
+      "event_type": "other",
+      "related_nodes": [
+        "601012",
+        "PS",
+        "polysilicon-dense",
+        "wafer-m10",
+        "cell-topcon",
+        "module"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-601012-20261212-bcfc",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "隆基绿能:关于隆基绿能2026年第一次临时股东会的法律意见书",
+      "url": "https://data.eastmoney.com/notices/detail/601012/AN202612111832633738.html",
+      "event_type": "other",
+      "related_nodes": [
+        "601012",
+        "PS",
+        "polysilicon-dense",
+        "wafer-m10",
+        "cell-topcon",
+        "module"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600487-20261212-bc8d",
+      "date": "2026-12-12",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:亨通光电独立董事关于第九届董事会第二十二次会议相关事项的独立意见",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612111832634131.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
     {
       "id": "cninfo-600522-20261210-f536",
       "date": "2026-12-10",
