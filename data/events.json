@@ -1,29 +1,137 @@
 {
-  "generated_at": "2026-12-14T10:34:51.483479+00:00",
+  "generated_at": "2026-12-15T16:33:40.042869+00:00",
   "sources": {
     "cninfo": {
       "ok": true,
-      "last_success_at": "2026-12-14T10:34:50.499847+00:00",
+      "last_success_at": "2026-12-15T16:33:34.524710+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "gfex": {
       "ok": true,
-      "last_success_at": "2026-12-14T10:34:51.482965+00:00",
+      "last_success_at": "2026-12-15T16:33:40.042435+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "customs": {
       "ok": true,
-      "last_success_at": "2026-12-14T10:34:51.483140+00:00",
+      "last_success_at": "2026-12-15T16:33:40.042628+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": "海关数据为月度发布，最新月份通常滞后 30-45 天"
     }
   },
   "events": [
+    {
+      "id": "cninfo-603938-20261215-9ffb",
+      "date": "2026-12-15",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "三孚股份:第六届董事会第三次会议决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/603938/AN202612141832698928.html",
+      "event_type": "other",
+      "related_nodes": [
+        "603938",
+        "SI",
+        "dmc",
+        "silicone-oil",
+        "fumed-silica"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-603938-20261215-c8af",
+      "date": "2026-12-15",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "三孚股份:关于投资新建年产1500吨(一期年产500吨)高纯石英砂项目的公告",
+      "url": "https://data.eastmoney.com/notices/detail/603938/AN202612141832698925.html",
+      "event_type": "capacity_change",
+      "related_nodes": [
+        "603938",
+        "SI",
+        "dmc",
+        "silicone-oil",
+        "fumed-silica"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-603938-20261215-cfc3",
+      "date": "2026-12-15",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "三孚股份:关于通过控股子公司投资年产16.276万吨硅烷偶联剂系列产品建设项目的公告",
+      "url": "https://data.eastmoney.com/notices/detail/603938/AN202612141832698924.html",
+      "event_type": "other",
+      "related_nodes": [
+        "603938",
+        "SI",
+        "dmc",
+        "silicone-oil",
+        "fumed-silica"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-603938-20261215-1de4",
+      "date": "2026-12-15",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "三孚股份:关于对子公司增资的公告",
+      "url": "https://data.eastmoney.com/notices/detail/603938/AN202612141832698927.html",
+      "event_type": "other",
+      "related_nodes": [
+        "603938",
+        "SI",
+        "dmc",
+        "silicone-oil",
+        "fumed-silica"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600596-20261215-182b",
+      "date": "2026-12-15",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "新安股份:新安股份关于公司及控股子公司提供担保的进展公告",
+      "url": "https://data.eastmoney.com/notices/detail/600596/AN202612141832694652.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600596",
+        "SI",
+        "dmc",
+        "silicone-107",
+        "silicone-oil"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600596-20261215-af16",
+      "date": "2026-12-15",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "新安股份:新安股份关于公司高级管理人员辞职的公告",
+      "url": "https://data.eastmoney.com/notices/detail/600596/AN202612141832694650.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600596",
+        "SI",
+        "dmc",
+        "silicone-107",
+        "silicone-oil"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
     {
       "id": "cninfo-002129-20261212-ae3d",
       "date": "2026-12-12",
