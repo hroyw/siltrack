@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-20T01:44:56.813505+00:00",
+  "generated_at": "2026-12-21T01:55:44.913917+00:00",
   "sources": {
     "cninfo": {
       "ok": true,
-      "last_success_at": "2026-12-20T01:44:50.845080+00:00",
+      "last_success_at": "2026-12-21T01:55:39.132222+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "gfex": {
       "ok": true,
-      "last_success_at": "2026-12-20T01:44:56.813095+00:00",
+      "last_success_at": "2026-12-21T01:55:44.913293+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "customs": {
       "ok": true,
-      "last_success_at": "2026-12-20T01:44:56.813272+00:00",
+      "last_success_at": "2026-12-21T01:55:44.913494+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": "海关数据为月度发布，最新月份通常滞后 30-45 天"
