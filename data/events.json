@@ -1,29 +1,63 @@
 {
-  "generated_at": "2026-12-21T01:55:44.913917+00:00",
+  "generated_at": "2026-12-22T03:44:32.004027+00:00",
   "sources": {
     "cninfo": {
       "ok": true,
-      "last_success_at": "2026-12-21T01:55:39.132222+00:00",
+      "last_success_at": "2026-12-22T03:44:29.545956+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "gfex": {
       "ok": true,
-      "last_success_at": "2026-12-21T01:55:44.913293+00:00",
+      "last_success_at": "2026-12-22T03:44:32.003445+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "customs": {
       "ok": true,
-      "last_success_at": "2026-12-21T01:55:44.913494+00:00",
+      "last_success_at": "2026-12-22T03:44:32.003658+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": "海关数据为月度发布，最新月份通常滞后 30-45 天"
     }
   },
   "events": [
+    {
+      "id": "cninfo-600487-20261222-aa5a",
+      "date": "2026-12-22",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:安徽承义律师事务所关于江苏亨通光电股份有限公司召开2026年第六次临时股东会的法律意见书",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612211832955173.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600487-20261222-0707",
+      "date": "2026-12-22",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:亨通光电2026年第六次临时股东会决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612211832955172.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
     {
       "id": "cninfo-601869-20261219-8b36",
       "date": "2026-12-19",
