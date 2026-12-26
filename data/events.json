@@ -1,29 +1,83 @@
 {
-  "generated_at": "2026-12-25T02:57:10.210637+00:00",
+  "generated_at": "2026-12-26T02:51:27.180500+00:00",
   "sources": {
     "cninfo": {
       "ok": true,
-      "last_success_at": "2026-12-25T02:57:07.907916+00:00",
+      "last_success_at": "2026-12-26T02:51:21.547412+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "gfex": {
       "ok": true,
-      "last_success_at": "2026-12-25T02:57:10.210118+00:00",
+      "last_success_at": "2026-12-26T02:51:27.180107+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "customs": {
       "ok": true,
-      "last_success_at": "2026-12-25T02:57:10.210309+00:00",
+      "last_success_at": "2026-12-26T02:51:27.180286+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": "海关数据为月度发布，最新月份通常滞后 30-45 天"
     }
   },
   "events": [
+    {
+      "id": "cninfo-600522-20261226-432a",
+      "date": "2026-12-26",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "中天科技:江苏中天科技股份有限公司2026年第一次临时股东会决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/600522/AN202612251833144480.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600522",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600522-20261226-4032",
+      "date": "2026-12-26",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "中天科技:北京市炜衡(南通)律师事务所关于江苏中天科技股份有限公司2026年第一次临时股东会之法律意见书",
+      "url": "https://data.eastmoney.com/notices/detail/600522/AN202612251833144482.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600522",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600438-20261226-7bea",
+      "date": "2026-12-26",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "通威股份:通威股份有限公司关于董事辞职的公告",
+      "url": "https://data.eastmoney.com/notices/detail/600438/AN202612251833142774.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600438",
+        "SI",
+        "PS",
+        "polysilicon-dense",
+        "wafer-m10",
+        "cell-topcon",
+        "module"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
     {
       "id": "cninfo-002129-20261225-42e6",
       "date": "2026-12-25",
