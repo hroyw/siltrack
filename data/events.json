@@ -1,29 +1,170 @@
 {
-  "generated_at": "2026-12-29T04:36:21.987411+00:00",
+  "generated_at": "2026-12-30T03:21:47.633743+00:00",
   "sources": {
     "cninfo": {
       "ok": true,
-      "last_success_at": "2026-12-29T04:36:19.705989+00:00",
+      "last_success_at": "2026-12-30T03:21:40.971530+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "gfex": {
       "ok": true,
-      "last_success_at": "2026-12-29T04:36:21.986903+00:00",
+      "last_success_at": "2026-12-30T03:21:47.633229+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "customs": {
       "ok": true,
-      "last_success_at": "2026-12-29T04:36:21.987116+00:00",
+      "last_success_at": "2026-12-30T03:21:47.633401+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": "海关数据为月度发布，最新月份通常滞后 30-45 天"
     }
   },
   "events": [
+    {
+      "id": "cninfo-002129-20261230-4a08",
+      "date": "2026-12-30",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "TCL中环:关于子公司投资建设项目暨投资设立合资公司的公告",
+      "url": "https://data.eastmoney.com/notices/detail/002129/AN202612291833324644.html",
+      "event_type": "other",
+      "related_nodes": [
+        "002129",
+        "PS",
+        "polysilicon-dense",
+        "wafer-m10",
+        "cell-topcon"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-002129-20261230-6074",
+      "date": "2026-12-30",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "TCL中环:第七届董事会第二十九次会议决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/002129/AN202612291833324635.html",
+      "event_type": "other",
+      "related_nodes": [
+        "002129",
+        "PS",
+        "polysilicon-dense",
+        "wafer-m10",
+        "cell-topcon"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-002129-20261230-4c2e",
+      "date": "2026-12-30",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "TCL中环:关于2027年度日常关联交易预计的公告",
+      "url": "https://data.eastmoney.com/notices/detail/002129/AN202612291833324640.html",
+      "event_type": "other",
+      "related_nodes": [
+        "002129",
+        "PS",
+        "polysilicon-dense",
+        "wafer-m10",
+        "cell-topcon"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600487-20261230-d86b",
+      "date": "2026-12-30",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:亨通光电2026年第七次临时股东会决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612291833316615.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-600487-20261230-7002",
+      "date": "2026-12-30",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "亨通光电:安徽承义律师事务所关于江苏亨通光电股份有限公司召开2026年第七次临时股东会的法律意见书",
+      "url": "https://data.eastmoney.com/notices/detail/600487/AN202612291833316616.html",
+      "event_type": "other",
+      "related_nodes": [
+        "600487",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-601869-20261230-3236",
+      "date": "2026-12-30",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "长飞光纤:长飞光纤光缆股份有限公司关于子公司参与设立私募基金的公告",
+      "url": "https://data.eastmoney.com/notices/detail/601869/AN202612291833316311.html",
+      "event_type": "other",
+      "related_nodes": [
+        "601869",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-002129-20261230-08fa",
+      "date": "2026-12-30",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "TCL中环:第七届独立董事第十四次专门会议决议",
+      "url": "https://data.eastmoney.com/notices/detail/002129/AN202612291833324632.html",
+      "event_type": "other",
+      "related_nodes": [
+        "002129",
+        "PS",
+        "polysilicon-dense",
+        "wafer-m10",
+        "cell-topcon"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-002129-20261230-e321",
+      "date": "2026-12-30",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "TCL中环:关于召开2027年第一次临时股东会通知的公告",
+      "url": "https://data.eastmoney.com/notices/detail/002129/AN202612291833324642.html",
+      "event_type": "other",
+      "related_nodes": [
+        "002129",
+        "PS",
+        "polysilicon-dense",
+        "wafer-m10",
+        "cell-topcon"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
     {
       "id": "cninfo-600487-20261229-5689",
       "date": "2026-12-29",
