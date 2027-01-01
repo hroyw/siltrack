@@ -1,29 +1,121 @@
 {
-  "generated_at": "2026-12-31T03:32:49.802646+00:00",
+  "generated_at": "2027-01-01T03:39:19.616968+00:00",
   "sources": {
     "cninfo": {
       "ok": true,
-      "last_success_at": "2026-12-31T03:32:43.264376+00:00",
+      "last_success_at": "2027-01-01T03:39:12.966599+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "gfex": {
       "ok": true,
-      "last_success_at": "2026-12-31T03:32:49.802217+00:00",
+      "last_success_at": "2027-01-01T03:39:19.616700+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": null
     },
     "customs": {
       "ok": true,
-      "last_success_at": "2026-12-31T03:32:49.802389+00:00",
+      "last_success_at": "2027-01-01T03:39:19.616842+00:00",
       "stale_days": 0,
       "error": null,
       "lag_note": "海关数据为月度发布，最新月份通常滞后 30-45 天"
     }
   },
   "events": [
+    {
+      "id": "cninfo-603260-20270101-8435",
+      "date": "2027-01-01",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "合盛硅业:合盛硅业关于2026年度第四季度担保情况的公告",
+      "url": "https://data.eastmoney.com/notices/detail/603260/AN202612311833522244.html",
+      "event_type": "other",
+      "related_nodes": [
+        "603260",
+        "SI",
+        "polysilicon-dense",
+        "dmc",
+        "silicone-107",
+        "silicone-oil",
+        "fumed-silica"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-688303-20270101-1afa",
+      "date": "2027-01-01",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "大全能源:大全能源2026年第二次临时股东会决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/688303/AN202612311833514414.html",
+      "event_type": "other",
+      "related_nodes": [
+        "688303",
+        "SI",
+        "PS",
+        "polysilicon-dense"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-688303-20270101-bde0",
+      "date": "2027-01-01",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "大全能源:上海市方达律师事务所关于新疆大全新能源股份有限公司2026年第二次临时股东会的法律意见书",
+      "url": "https://data.eastmoney.com/notices/detail/688303/AN202612311833514415.html",
+      "event_type": "other",
+      "related_nodes": [
+        "688303",
+        "SI",
+        "PS",
+        "polysilicon-dense"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-603938-20270101-bbc3",
+      "date": "2027-01-01",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "三孚股份:关于子公司完成工商变更登记的公告",
+      "url": "https://data.eastmoney.com/notices/detail/603938/AN202612311833510992.html",
+      "event_type": "other",
+      "related_nodes": [
+        "603938",
+        "SI",
+        "dmc",
+        "silicone-oil",
+        "fumed-silica"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-603260-20270101-f55c",
+      "date": "2027-01-01",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "合盛硅业:合盛硅业关于控股股东及其一致行动人部分股份质押的公告",
+      "url": "https://data.eastmoney.com/notices/detail/603260/AN202612311833522245.html",
+      "event_type": "other",
+      "related_nodes": [
+        "603260",
+        "SI",
+        "polysilicon-dense",
+        "dmc",
+        "silicone-107",
+        "silicone-oil",
+        "fumed-silica"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
     {
       "id": "cninfo-601869-20261231-1397",
       "date": "2026-12-31",
@@ -77,6 +169,57 @@
         "wafer-m10",
         "cell-topcon",
         "module"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-300821-20261231-93a9",
+      "date": "2026-12-31",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "东岳硅材:第三届董事会第二十二次会议决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/300821/AN202612311833518775.html",
+      "event_type": "other",
+      "related_nodes": [
+        "300821",
+        "SI",
+        "dmc",
+        "silicone-107"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-300821-20261231-efd5",
+      "date": "2026-12-31",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "东岳硅材:关于2027年度日常关联交易预计的公告",
+      "url": "https://data.eastmoney.com/notices/detail/300821/AN202612311833518581.html",
+      "event_type": "other",
+      "related_nodes": [
+        "300821",
+        "SI",
+        "dmc",
+        "silicone-107"
+      ],
+      "summary": null,
+      "raw_text_excerpt": ""
+    },
+    {
+      "id": "cninfo-601869-20261231-67c8",
+      "date": "2026-12-31",
+      "source": "cninfo",
+      "source_label": "巨潮资讯",
+      "title": "长飞光纤:长飞光纤光缆股份有限公司投资者关系活动记录表-20261225",
+      "url": "https://data.eastmoney.com/notices/detail/601869/AN202612311833508703.html",
+      "event_type": "other",
+      "related_nodes": [
+        "601869",
+        "quartz-sand",
+        "optical-preform",
+        "optical-fiber"
       ],
       "summary": null,
       "raw_text_excerpt": ""
